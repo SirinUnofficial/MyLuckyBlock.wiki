@@ -29,3 +29,35 @@
 ```
 
 语法：`/myluckyblock debug "事件包ID" 事件ID`。
+
+---
+
+## English
+
+`list` and `addons` require permission level 1. `debug` requires permission level 2 and is also controlled by a configuration switch.
+
+### 1. View addons
+
+```mcfunction
+/myluckyblock addons
+```
+
+Shows the scanned ZIP files, the block definition count, block IDs, event groups, hardness, and explosion resistance.
+
+### 2. View event packs
+
+```mcfunction
+/myluckyblock list
+```
+
+Shows loaded event pack IDs, the total event count, category counts, and `name`, `version`, and `info`.
+
+### 3. Manually trigger a specified event
+
+Enable `enableDebugCommand` in [Configuration](Configuration#english).
+
+```mcfunction
+/myluckyblock debug "myluckyblock:vanilla" 1
+```
+
+Syntax: `/myluckyblock debug "event-pack-ID" event-ID`.

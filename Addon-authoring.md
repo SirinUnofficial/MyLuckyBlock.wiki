@@ -22,3 +22,28 @@
 - [Shared fields](Shared-fields#中文)
 - [Luck and limited outcomes](Lucky-block-data#中文)
 - [Disabling event packs](Disabled-packs#中文)
+
+---
+
+## English
+
+This section explains how to make addons with JSON. Addons are also called sub-packs.
+
+### Where to start
+
+For your first addon, start with [Getting started](Getting-started#english). It first adds events to an existing block. If you need a standalone block, read block definitions and the appearance file layout next.
+
+See [Installing addons](Installation#english) in Part 1 for how to install an existing addon.
+
+### Tutorials and references
+
+- [Getting started](Getting-started#english)
+- [File layout](Pack-layout#english)
+- [Block definitions](Block-definitions#english)
+- [Block and item appearance](Appearance#english)
+- [Event packs](Event-packs#english)
+- [Event groups](Event-groups#english)
+- [Action index](Actions#english)
+- [Shared fields](Shared-fields#english)
+- [Luck and limited outcomes](Lucky-block-data#english)
+- [Disabling event packs](Disabled-packs#english)

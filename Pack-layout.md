@@ -16,3 +16,22 @@
 将`lucky/`、`data/`、`assets/`和`pack.mcmeta`放在根目录。
 
 下一步：[方块定义](Block-definitions#中文)或[事件包](Event-packs#中文)。
+
+---
+
+## English
+
+All paths below are relative to the ZIP root directory.
+
+| Path | When required | Description |
+| --- | --- | --- |
+| `pack.mcmeta` | Required to load `/data/` or `/assets/` | Minecraft pack metadata |
+| `lucky/*.json` | Required to register a new lucky block | Only direct JSON files in `/lucky/` are read |
+| `data/namespace/*` | Required to add or modify events | Data pack |
+| `assets/namespace/*` | Optional | Resource pack |
+
+### Pre-packaging check
+
+Place `lucky/`, `data/`, `assets/`, and `pack.mcmeta` in the root directory.
+
+Next: [Block definitions](Block-definitions#english) or [Event packs](Event-packs#english).

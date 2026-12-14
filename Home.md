@@ -25,3 +25,31 @@
 - [Shared fields](Shared-fields#中文)
 - [Luck and limited outcomes](Lucky-block-data#中文)
 - [Disabling event packs](Disabled-packs#中文)
+
+---
+
+## English
+
+### Player guide
+
+For players. Start with [Player guide](Player-guide#english) to learn gameplay, configuration, commands, and addon installation.
+
+- [Gameplay](Gameplay#english)
+- [Configuration](Configuration#english)
+- [Commands](Commands#english)
+- [Installing addons and troubleshooting](Installation#english)
+
+### Addon authoring
+
+For developers. Start with [Addon authoring](Addon-authoring#english) to learn the field reference and write JSON.
+
+- [Getting started](Getting-started#english)
+- [File layout](Pack-layout#english)
+- [Block definitions](Block-definitions#english)
+- [Block and item appearance](Appearance#english)
+- [Event packs](Event-packs#english)
+- [Event groups](Event-groups#english)
+- [Action index](Actions#english)
+- [Shared fields](Shared-fields#english)
+- [Luck and limited outcomes](Lucky-block-data#english)
+- [Disabling event packs](Disabled-packs#english)

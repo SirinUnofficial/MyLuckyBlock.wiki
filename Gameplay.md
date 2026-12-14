@@ -30,3 +30,36 @@
 | 腐肉 | -4 |
 | 蜘蛛眼 | -8 |
 | 不死图腾 | +8 |
+
+---
+
+## English
+
+### 1. Obtaining
+
+Lucky blocks generate naturally on the surface or are obtained by crafting. The recipe is shaped: place 1 block of redstone in the center and gold ingots in the 8 surrounding slots to get 1 lucky block. The item ID is `myluckyblock:my_lucky_block`.
+
+### 2. Triggering events
+
+Breaking a lucky block triggers a random event. By default, breaking in creative mode also triggers it. Redstone signals can also trigger it.
+
+Breaking a lucky block with Silk Touch does not execute a random event. It drops the block itself.
+
+### 3. Luck value
+
+The range is `-100` to `100`. Positive values favor lucky events. Negative values favor unlucky events.
+
+Place a lucky block and one of the following materials in the crafting grid to adjust the luck value.
+
+| Material | Luck value change |
+| --- | --- |
+| Diamond | +4 |
+| Emerald | +4 |
+| Gold Ingot | +2 |
+| Iron Ingot | +1 |
+| Netherite Ingot | +12 |
+| Ominous Bottle | -32 |
+| Pufferfish | -8 |
+| Rotten Flesh | -4 |
+| Spider Eye | -8 |
+| Totem of Undying | +8 |
